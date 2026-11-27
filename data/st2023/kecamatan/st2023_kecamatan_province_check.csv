@@ -1,0 +1,39 @@
+province,regencies,regencies_missing,kecamatan_rows,holders_from_kecamatan,holders_national_table,coverage_pct,age_groups_match
+Aceh,23,2,260,692104,825798,83.81,False
+Sumatera Utara,33,1,440,1458829,1516399,96.2,False
+Sumatera Barat,19,1,175,763525,769204,99.26,False
+Riau,12,1,152,619470,728647,85.02,False
+Jambi,11,1,133,513704,565489,90.84,False
+Sumatera Selatan,17,0,241,1185289,1185289,100.0,True
+Bengkulu,10,0,129,335782,335782,100.0,True
+Lampung,15,0,229,1371783,1371783,100.0,True
+Kepulauan Bangka Belitung,7,0,47,167480,167480,100.0,True
+Kepulauan Riau,7,0,78,81006,81006,100.0,True
+DKI Jakarta,6,1,36,11120,13416,82.89,False
+Jawa Barat,27,1,617,3204918,3292120,97.35,False
+Jawa Tengah,35,4,518,3825280,4363708,87.66,False
+DI Yogyakarta,5,0,78,431133,431133,100.0,False
+Jawa Timur,38,2,636,5479320,5676717,96.52,False
+Banten,8,0,155,607495,609226,99.72,False
+Bali,9,0,57,369271,369271,100.0,True
+Nusa Tenggara Barat,10,1,105,589452,768765,76.68,False
+Nusa Tenggara Timur,22,4,275,796592,901801,88.33,False
+Kalimantan Barat,14,2,142,656782,729776,90.0,False
+Kalimantan Tengah,14,1,131,303534,310633,97.71,False
+Kalimantan Selatan,13,3,117,372027,487982,76.24,False
+Kalimantan Timur,10,1,101,190664,210037,90.78,False
+Kalimantan Utara,5,0,55,61224,61224,100.0,True
+Sulawesi Utara,15,2,141,223022,271269,82.21,False
+Sulawesi Tengah,13,0,176,457492,457492,100.0,True
+Sulawesi Selatan,24,1,300,1051842,1121665,93.78,False
+Sulawesi Tenggara,17,1,193,314920,349855,90.01,False
+Gorontalo,6,2,55,125040,149235,83.79,False
+Sulawesi Barat,6,0,69,206308,206308,100.0,True
+Maluku,11,3,74,125680,208862,60.17,False
+Maluku Utara,10,0,118,153790,153790,100.0,True
+Papua Barat,7,0,86,50105,50105,100.0,True
+Papua Barat Daya,6,0,132,32995,32995,100.0,True
+Papua,9,1,109,67059,73676,91.02,False
+Papua Selatan,4,0,80,67589,67637,99.93,False
+Papua Tengah,8,0,131,205438,205438,100.0,False
+Papua Pegunungan,8,0,247,216232,221189,97.76,False
