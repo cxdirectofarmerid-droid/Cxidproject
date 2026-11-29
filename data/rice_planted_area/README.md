@@ -22,3 +22,19 @@ Rows with `is_kabupaten_total=True` are BPS's own kabupaten total rows. Exclude 
   Gunungjati 191, Kapetakan 609, Suranenggala 295). The values are kept as published.
 - Tapanuli Tengah's table is titled "Luas Areal Tanaman" (crop area). Rice is planted over several seasons a year, so
   planted area can be larger than the paddy-field baseline.
+
+## `lbs2024_sawah_kecamatan_sumatra.csv`: paddy-field baseline (Lahan Baku Sawah 2024) by kecamatan, Sumatra
+
+This is the **standing paddy-field area**, not planted area. A field planted two or three times a year counts once here.
+
+- Source: Kementan geoportal `LBS_2024/MapServer` (ATR/BPN Lahan Baku Sawah 2024), dissolved by kabupaten.
+  Kecamatan boundaries: geoportal `Batas_Administrasi/MapServer` (Batas_wilayah, field `WADMKC`).
+- Method: each kabupaten's LBS polygons were intersected with the kecamatan polygons and the area computed
+  in an equal-area projection (EPSG:6933).
+- Coverage: the 148 kabupaten/kota of Sumatra, 1,699,165 ha in total. The service names only Sumatra by kabupaten.
+  The rest of Indonesia (about 5.52 Mha) is one unlabelled feature that the server fails to return, even simplified.
+- Check: in every kabupaten the kecamatan pieces sum to 96–102% of the kabupaten's LBS area. Overlaps and gaps
+  between the two boundary sets cause the difference.
+- `boundary_sliver=True` marks a piece under 5 ha that is also under 2% of that kecamatan's LBS area. These usually come from
+  the LBS kabupaten edge not lining up with the kecamatan boundary. Drop them for a clean one-kabupaten-per-kecamatan table.
+- `bps_kab_code` is the 4-digit BPS kabupaten code, matched by name. `kec_oid` is the kecamatan polygon's OBJECTID in the geoportal layer.
