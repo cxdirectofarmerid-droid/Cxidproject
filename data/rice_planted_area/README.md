@@ -57,3 +57,12 @@ Only this period has a kecamatan table. The four earlier periods (18 Dec 2024 to
   close to the official LBS 2024 figure of 7.38 Mha.
 - 1,615 rows have `lbs = 0` (kecamatan with no paddy fields). 106 rows share a province, kabupaten and kecamatan name with another row.
   They are separate polygons of the same kecamatan (`id` differs), so sum them when aggregating.
+
+## `big_lbs2019_kabupaten.csv`: Lahan Baku Sawah 2019 per kabupaten (BIG Satu Peta)
+
+- Source: BIG Satu Peta, `kspservices.big.go.id/satupeta/rest/services/PUBLIK/SUMBER_DAYA_ALAM_DAN_LINGKUNGAN/MapServer/36`
+  "Peta Lahan baku Sawah Nasional skala minimal 1:50.000". It has 1,242,551 polygons with fields `wadmpr`, `wadmkk`, `q_name19`, `luas_polyg` (ha).
+- The total is 7,463,948 ha, which matches the official **LBS 2019** figure (Kepmen ATR/BPN 686/2019) exactly. So this is the 2019 baseline,
+  not 2024. It is paddy-field area, not planted area.
+- The layer has no kecamatan field. Sums here are grouped on the server by province and kabupaten (`n_poligon`, `luas_ha`).
+- For kecamatan-level baseline area, use the `lbs` column of the SIMOTANDI file (all Indonesia, about 7.50 Mha).
