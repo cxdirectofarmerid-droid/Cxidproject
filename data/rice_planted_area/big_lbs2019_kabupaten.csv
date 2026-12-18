@@ -1,0 +1,473 @@
+provinsi,kabupaten,n_poligon,luas_ha
+Aceh,Aceh Barat,7432,10152.74
+Aceh,Aceh Barat Daya,8205,8299.09
+Aceh,Aceh Besar,12332,25683.96
+Aceh,Aceh Jaya,4034,8943.53
+Aceh,Aceh Selatan,5120,7460.83
+Aceh,Aceh Singkil,594,1086.82
+Aceh,Aceh Tamiang,8603,9300.09
+Aceh,Aceh Tengah,8280,4105.73
+Aceh,Aceh Tenggara,2616,8779.55
+Aceh,Aceh Timur,11749,19509.32
+Aceh,Aceh Utara,11797,38413.04
+Aceh,Bener Meriah,1194,940.76
+Aceh,Bireuen,12652,14929.55
+Aceh,Gayo Lues,8628,4855.14
+Aceh,Kota Banda Aceh,62,58.38
+Aceh,Kota Langsa,2436,1083.89
+Aceh,Kota Lhokseumawe,565,1068.48
+Aceh,Kota Subulussalam,426,1855.53
+Aceh,Nagan Raya,3659,6691.62
+Aceh,Pidie,10652,24789.2
+Aceh,Pidie Jaya,4989,8818.04
+Aceh,Simeulue,7103,7171.55
+Bali,Badung,10545,9072.48
+Bali,Bangli,2940,2210.45
+Bali,Buleleng,12402,8860.66
+Bali,Gianyar,14998,11780.8
+Bali,Jembrana,3677,7139.68
+Bali,Karangasem,8446,6584.14
+Bali,Klungkung,3816,3572.22
+Bali,Kota Denpasar,2060,2164.06
+Bali,Tabanan,18449,19611.38
+Banten,Kota Cilegon,589,1690.78
+Banten,Kota Serang,891,8475.34
+Banten,Kota Tangerang,370,1142.67
+Banten,Kota Tangerang Selatan,104,238.13
+Banten,Lebak,25025,51296.92
+Banten,Pandeglang,11672,52640.03
+Banten,Serang,4648,49462.56
+Banten,Tangerang,3390,39388.53
+Bengkulu,Bengkulu Selatan,1132,8329.31
+Bengkulu,Bengkulu Tengah,812,2187.89
+Bengkulu,Bengkulu Utara,824,4591.94
+Bengkulu,Kaur,538,6116.4
+Bengkulu,Kepahiang,892,3344.56
+Bengkulu,Kota Bengkulu,46,580.0
+Bengkulu,Lebong,464,8479.46
+Bengkulu,Muko Muko,384,3391.92
+Bengkulu,Rejang Lebong,557,5062.5
+Bengkulu,Seluma,1848,8756.23
+DI Yogyakarta,Bantul,6894,14945.18
+DI Yogyakarta,Gunungkidul,33111,31973.49
+DI Yogyakarta,Kota Yogyakarta,127,51.3
+DI Yogyakarta,Kulon Progo,3348,11008.17
+DI Yogyakarta,Sleman,9096,18294.93
+DKI Jakarta,Kota Jakarta Barat,5,45.24
+DKI Jakarta,Kota Jakarta Timur,6,28.14
+DKI Jakarta,Kota Jakarta Utara,20,340.64
+Gorontalo,Boalemo,1476,4940.06
+Gorontalo,Bone Bolango,664,2261.52
+Gorontalo,Gorontalo,3412,15217.79
+Gorontalo,Gorontalo Utara,1588,4761.0
+Gorontalo,Kota Gorontalo,405,1136.07
+Gorontalo,Pahuwato,1085,4739.46
+Jambi,Batanghari,391,7287.35
+Jambi,Bungo,829,4439.06
+Jambi,Kerinci,941,12876.11
+Jambi,Kota Jambi,69,520.33
+Jambi,Kota Sungai Penuh,105,3951.86
+Jambi,Merangin,1034,5786.79
+Jambi,Muaro Jambi,510,6370.92
+Jambi,Sarolangun,583,3835.26
+Jambi,Tanjung Jabung Barat,300,7818.85
+Jambi,Tanjung Jabung Timur,776,10523.33
+Jambi,Tebo,415,4939.48
+Jawa Barat,Bandung,7301,31158.22
+Jawa Barat,Bandung Barat,7590,16767.18
+Jawa Barat,Bekasi,3248,57510.76
+Jawa Barat,Bogor,28823,46141.36
+Jawa Barat,Ciamis,8133,31300.38
+Jawa Barat,Cianjur,26046,67510.81
+Jawa Barat,Cimahi,123,177.2
+Jawa Barat,Cirebon,3684,53396.25
+Jawa Barat,Garut,16105,42718.66
+Jawa Barat,Indramayu,8130,122920.1
+Jawa Barat,Karawang,3940,101961.77
+Jawa Barat,Kota Bandung,376,1009.37
+Jawa Barat,Kota Banjar,726,3106.71
+Jawa Barat,Kota Bekasi,109,531.62
+Jawa Barat,Kota Bogor,94,86.41
+Jawa Barat,Kota Cirebon,136,272.7
+Jawa Barat,Kota Depok,11,7.39
+Jawa Barat,Kota Sukabumi,750,1509.86
+Jawa Barat,Kota Tasikmalaya,1712,5373.14
+Jawa Barat,Kuningan,4813,28016.98
+Jawa Barat,Majalengka,7727,56161.63
+Jawa Barat,Pangandaran,3822,17674.68
+Jawa Barat,Purwakarta,8752,19245.06
+Jawa Barat,Subang,16511,90531.77
+Jawa Barat,Sukabumi,26976,56782.67
+Jawa Barat,Sumedang,10444,31166.8
+Jawa Barat,Tasikmalaya,35479,45178.45
+Jawa Tengah,Banjarnegara,4459,12101.5
+Jawa Tengah,Banyumas,8663,30896.31
+Jawa Tengah,Batang,3663,18304.49
+Jawa Tengah,Blora,16694,69760.01
+Jawa Tengah,Boyolali,9546,27521.69
+Jawa Tengah,Brebes,5927,65108.0
+Jawa Tengah,Cilacap,8402,66526.66
+Jawa Tengah,Demak,5737,59379.34
+Jawa Tengah,Grobogan,22607,90776.13
+Jawa Tengah,Jepara,14972,26409.94
+Jawa Tengah,Karanganyar,9955,22268.7
+Jawa Tengah,Kebumen,4458,44085.1
+Jawa Tengah,Kendal,5406,24334.79
+Jawa Tengah,Klaten,10424,31705.46
+Jawa Tengah,Kota Magelang,190,170.95
+Jawa Tengah,Kota Pekalongan,151,955.78
+Jawa Tengah,Kota Salatiga,258,623.5
+Jawa Tengah,Kota Semarang,1463,2645.0
+Jawa Tengah,Kota Surakarta,140,80.5
+Jawa Tengah,Kota Tegal,92,592.76
+Jawa Tengah,Kudus,4202,19984.07
+Jawa Tengah,Magelang,12824,28690.96
+Jawa Tengah,Pati,10499,59470.72
+Jawa Tengah,Pekalongan,2939,22431.44
+Jawa Tengah,Pemalang,3902,35527.56
+Jawa Tengah,Purbalingga,4845,19695.41
+Jawa Tengah,Purworejo,3930,29796.25
+Jawa Tengah,Rembang,6807,38016.62
+Jawa Tengah,Semarang,8492,22033.99
+Jawa Tengah,Sragen,11854,45222.02
+Jawa Tengah,Sukoharjo,5805,21824.76
+Jawa Tengah,Tegal,3553,38965.17
+Jawa Tengah,Temanggung,3671,17641.69
+Jawa Tengah,Wonogiri,22128,44069.93
+Jawa Tengah,Wonosobo,4889,12043.54
+Jawa Timur,Bangkalan,3923,35383.55
+Jawa Timur,Banyuwangi,5118,68095.01
+Jawa Timur,Blitar,2365,32552.65
+Jawa Timur,Bojonegoro,4758,83197.42
+Jawa Timur,Bondowoso,1660,35758.41
+Jawa Timur,Gresik,862,41212.39
+Jawa Timur,Jember,3302,80122.58
+Jawa Timur,Jombang,1445,40668.7
+Jawa Timur,Kediri,3177,44331.55
+Jawa Timur,Kota Batu,175,1613.06
+Jawa Timur,Kota Blitar,79,936.54
+Jawa Timur,Kota Kediri,250,1987.9
+Jawa Timur,Kota Madiun,154,1062.17
+Jawa Timur,Kota Malang,154,1215.96
+Jawa Timur,Kota Mojokerto,42,439.03
+Jawa Timur,Kota Pasuruan,113,888.4
+Jawa Timur,Kota Probolinggo,93,2231.6
+Jawa Timur,Kota Surabaya,134,2226.04
+Jawa Timur,Lamongan,2614,99386.97
+Jawa Timur,Lumajang,939,34597.32
+Jawa Timur,Madiun,3305,31542.07
+Jawa Timur,Magetan,2893,24742.73
+Jawa Timur,Malang,2768,44374.85
+Jawa Timur,Mojokerto,959,37246.61
+Jawa Timur,Nganjuk,2875,46173.98
+Jawa Timur,Ngawi,4876,50104.53
+Jawa Timur,Pacitan,5400,11798.43
+Jawa Timur,Pamekasan,3697,24473.45
+Jawa Timur,Pasuruan,1771,35539.37
+Jawa Timur,Ponorogo,9971,34937.76
+Jawa Timur,Probolinggo,1400,39771.26
+Jawa Timur,Sampang,4389,30847.96
+Jawa Timur,Sidoarjo,799,23093.01
+Jawa Timur,Situbondo,1331,32815.4
+Jawa Timur,Sumenep,2885,35543.44
+Jawa Timur,Trenggalek,2529,12048.14
+Jawa Timur,Tuban,2554,66534.05
+Jawa Timur,Tulungagung,2588,25414.79
+Kalimantan Barat,Bengkayang,2335,10500.01
+Kalimantan Barat,Kapuas Hulu,2220,12458.9
+Kalimantan Barat,Kayong Utara,792,12592.61
+Kalimantan Barat,Ketapang,1674,32525.12
+Kalimantan Barat,Kota Pontianak,59,252.72
+Kalimantan Barat,Kota Singkawang,238,2699.89
+Kalimantan Barat,Kubu Raya,4310,34869.91
+Kalimantan Barat,Landak,4731,26670.04
+Kalimantan Barat,Melawi,918,4018.58
+Kalimantan Barat,Mempawah,1022,12459.76
+Kalimantan Barat,Sambas,6835,43514.29
+Kalimantan Barat,Sanggau,4480,24532.64
+Kalimantan Barat,Sekadau,2852,8891.38
+Kalimantan Barat,Sintang,1916,16986.45
+Kalimantan Selatan,Balangan,575,7926.92
+Kalimantan Selatan,Banjar,3242,50785.07
+Kalimantan Selatan,Barito Kuala,4088,71691.43
+Kalimantan Selatan,Hulu Sungai Selatan,646,27976.06
+Kalimantan Selatan,Hulu Sungai Tengah,1013,26368.41
+Kalimantan Selatan,Hulu Sungai Utara,315,22353.35
+Kalimantan Selatan,Kota Banjarbaru,120,1702.43
+Kalimantan Selatan,Kota Banjarmasin,90,2653.28
+Kalimantan Selatan,Kotabaru,502,5744.52
+Kalimantan Selatan,Tabalong,897,9496.64
+Kalimantan Selatan,Tanah Bumbu,422,8928.31
+Kalimantan Selatan,Tanah Laut,2668,24295.99
+Kalimantan Selatan,Tapin,1454,31222.8
+Kalimantan Tengah,Barito Selatan,482,7794.29
+Kalimantan Tengah,Barito Timur,480,5395.92
+Kalimantan Tengah,Barito Utara,133,1534.53
+Kalimantan Tengah,Gunungmas,53,475.24
+Kalimantan Tengah,Kapuas,4493,65685.67
+Kalimantan Tengah,Katingan,498,11026.2
+Kalimantan Tengah,Kota Palangkaraya,40,99.19
+Kalimantan Tengah,Kotawaringin Barat,193,2934.31
+Kalimantan Tengah,Kotawaringin Timur,549,8783.22
+Kalimantan Tengah,Lamandau,135,261.31
+Kalimantan Tengah,Murung Raya,54,89.41
+Kalimantan Tengah,Pulang Pisau,1776,27130.58
+Kalimantan Tengah,Seruyan,257,3111.43
+Kalimantan Tengah,Sukamara,107,2165.19
+Kalimantan Timur,Berau,287,1919.02
+Kalimantan Timur,Kota Balikpapan,54,132.52
+Kalimantan Timur,Kota Bontang,21,65.22
+Kalimantan Timur,Kota Samarinda,383,2059.53
+Kalimantan Timur,Kutai Barat,37,171.94
+Kalimantan Timur,Kutai Kartanegara,2259,18659.44
+Kalimantan Timur,Kutai Timur,316,2638.85
+Kalimantan Timur,Mahakam Ulu,1,24.36
+Kalimantan Timur,Paser,924,8360.81
+Kalimantan Timur,Penajam Paser Utara,714,7374.03
+Kalimantan Utara,Bulungan,1194,5881.14
+Kalimantan Utara,Kota Tarakan,10,9.55
+Kalimantan Utara,Malinau,430,1706.47
+Kalimantan Utara,Nunukan,833,4145.13
+Kalimantan Utara,Tana Tidung,27,179.63
+Kepulauan Bangka Belitung,Bangka,77,2440.2
+Kepulauan Bangka Belitung,Bangka Barat,83,2679.96
+Kepulauan Bangka Belitung,Bangka Selatan,155,13556.73
+Kepulauan Bangka Belitung,Bangka Tengah,18,250.39
+Kepulauan Bangka Belitung,Belitung,96,983.45
+Kepulauan Bangka Belitung,Belitung Timur,62,2491.52
+Kepulauan Riau,Bintan,85,154.32
+Kepulauan Riau,Karimun,15,182.82
+Kepulauan Riau,Kepulauan Anambas,21,99.28
+Kepulauan Riau,Kota Tanjung Pinang,3,1.32
+Kepulauan Riau,Lingga,23,514.61
+Kepulauan Riau,Natuna,81,442.12
+Lampung,Kota Bandar Lampung,16,619.32
+Lampung,Lampung Barat,3328,10464.65
+Lampung,Lampung Selatan,1425,38687.99
+Lampung,Lampung Tengah,1065,79664.17
+Lampung,Lampung Timur,358,58592.12
+Lampung,Lampung Utara,102,14972.92
+Lampung,Mesuji,186,30611.07
+Lampung,Metro,11,2947.9
+Lampung,Pesawaran,174,13304.54
+Lampung,Pesisir Barat,125,8587.7
+Lampung,Pringsewu,80,13928.26
+Lampung,Tanggamus,523,16842.67
+Lampung,Tulang Bawang,102,51094.78
+Lampung,Tulang Bawang Barat,44,6996.64
+Lampung,Way Kanan,257,14384.18
+Maluku,Buru,710,7327.95
+Maluku,Maluku Tengah,529,8120.3
+Maluku,Seram Bagian Barat,131,988.61
+Maluku,Seram Bagian Timur,193,1846.53
+Maluku Utara,Halmahera Barat,572,1128.35
+Maluku Utara,Halmahera Selatan,452,1089.88
+Maluku Utara,Halmahera Tengah,599,1513.2
+Maluku Utara,Halmahera Timur,1809,5913.65
+Maluku Utara,Halmahera Utara,596,1820.51
+Maluku Utara,Kepulauan Sula,15,75.13
+Maluku Utara,Kota Tidore Kepulauan,160,447.91
+Maluku Utara,Pulau Morotai,658,1369.01
+Maluku Utara,Pulau Taliabu,59,184.8
+Nusa Tenggara Barat,Bima,5854,41094.21
+Nusa Tenggara Barat,Dompu,703,16843.82
+Nusa Tenggara Barat,Kota Bima,294,1620.85
+Nusa Tenggara Barat,Kota Mataram,849,1564.27
+Nusa Tenggara Barat,Lombok Barat,6356,15004.4
+Nusa Tenggara Barat,Lombok Tengah,10532,50281.81
+Nusa Tenggara Barat,Lombok Timur,12738,39388.98
+Nusa Tenggara Barat,Lombok Utara,1475,5117.37
+Nusa Tenggara Barat,Sumbawa,3986,54919.13
+Nusa Tenggara Barat,Sumbawa Barat,784,8704.17
+Nusa Tenggara Timur,Alor,131,557.55
+Nusa Tenggara Timur,Belu,2401,5505.11
+Nusa Tenggara Timur,Ende,1291,4257.75
+Nusa Tenggara Timur,Flores Timur,187,567.24
+Nusa Tenggara Timur,Kota Kupang,299,487.4
+Nusa Tenggara Timur,Kupang,4022,15236.65
+Nusa Tenggara Timur,Lembata,18,81.99
+Nusa Tenggara Timur,Malaka,765,4901.38
+Nusa Tenggara Timur,Manggarai,2680,12240.75
+Nusa Tenggara Timur,Manggarai Barat,4861,18267.24
+Nusa Tenggara Timur,Manggarai Timur,4998,13627.13
+Nusa Tenggara Timur,Nagekeo,1417,7072.65
+Nusa Tenggara Timur,Ngada,1438,7319.53
+Nusa Tenggara Timur,Rote Ndao,3479,10256.4
+Nusa Tenggara Timur,Sabu Raijua,1517,2387.68
+Nusa Tenggara Timur,Sikka,655,2011.53
+Nusa Tenggara Timur,Sumba Barat,1215,7800.43
+Nusa Tenggara Timur,Sumba Barat Daya,1223,6390.09
+Nusa Tenggara Timur,Sumba Tengah,1239,6399.89
+Nusa Tenggara Timur,Sumba Timur,4573,16474.38
+Nusa Tenggara Timur,Timor Tengah Selatan,1535,5256.36
+Nusa Tenggara Timur,Timor Tengah Utara,1651,8421.23
+Papua,Jayapura,84,826.52
+Papua,Jayawijaya,22,391.18
+Papua,Keerom,40,920.37
+Papua,Kota Jayapura,109,897.12
+Papua,Mappi,16,42.24
+Papua,Merauke,2765,30258.3
+Papua,Mimika,21,157.98
+Papua,Nabire,237,2404.81
+Papua,Pegunungan Bintang,1,23.82
+Papua,Sarmi,32,251.16
+Papua,Waropen,3,21.27
+Papua Barat,Fak Fak,3,239.06
+Papua Barat,Kota Sorong,7,22.9
+Papua Barat,Manokwari,328,3567.67
+Papua Barat,Manokwari Selatan,192,864.96
+Papua Barat,Raja Ampat,42,219.25
+Papua Barat,Sorong,415,2985.7
+Papua Barat,Sorong Selatan,28,235.72
+Papua Barat,Teluk Bintuni,48,582.96
+Papua Barat,Teluk Wondama,6,141.62
+Riau,Bengkalis,311,2992.42
+Riau,Indragiri Hilir,886,19020.55
+Riau,Indragiri Hulu,237,2667.3
+Riau,Kampar,463,3220.42
+Riau,Kepulauan Meranti,137,3436.24
+Riau,Kota Dumai,13,217.36
+Riau,Kota Pekanbaru,1,3.27
+Riau,Kuantan Singingi,373,6212.58
+Riau,Pelalawan,54,6718.24
+Riau,Rokan Hilir,935,12185.64
+Riau,Rokan Hulu,781,1683.64
+Riau,Siak,207,4331.71
+Sulawesi Barat,Majene,168,739.54
+Sulawesi Barat,Mamasa,3736,10176.08
+Sulawesi Barat,Mamuju,800,7471.45
+Sulawesi Barat,Mamuju Tengah,266,3671.24
+Sulawesi Barat,Mamuju Utara,136,811.96
+Sulawesi Barat,Polewali Mandar,755,16614.71
+Sulawesi Selatan,Bantaeng,662,6584.58
+Sulawesi Selatan,Barru,2327,15702.55
+Sulawesi Selatan,Bone,11871,117841.89
+Sulawesi Selatan,Bulukumba,2626,24843.96
+Sulawesi Selatan,Enrekang,3456,8453.52
+Sulawesi Selatan,Gowa,5008,32903.25
+Sulawesi Selatan,Jeneponto,2513,25995.74
+Sulawesi Selatan,Kepulauan Selayar,697,1808.83
+Sulawesi Selatan,Kota Makassar,288,2035.33
+Sulawesi Selatan,Kota Palopo,324,1569.8
+Sulawesi Selatan,Kota Parepare,140,865.38
+Sulawesi Selatan,Luwu,3277,30655.02
+Sulawesi Selatan,Luwu Timur,2457,23394.36
+Sulawesi Selatan,Luwu Utara,3416,27873.69
+Sulawesi Selatan,Maros,3502,26204.58
+Sulawesi Selatan,Pangkajene Dan Kepulauan,2476,16819.37
+Sulawesi Selatan,Pinrang,2741,48810.78
+Sulawesi Selatan,Sidenreng Rappang,1891,48830.98
+Sulawesi Selatan,Sinjai,4395,16322.33
+Sulawesi Selatan,Soppeng,2073,28355.12
+Sulawesi Selatan,Takalar,1180,17182.26
+Sulawesi Selatan,Tana Toraja,3848,14392.26
+Sulawesi Selatan,Toraja Utara,4120,16047.26
+Sulawesi Selatan,Wajo,4452,101325.56
+Sulawesi Tengah,Banggai,1856,23809.28
+Sulawesi Tengah,Banggai Kepulauan,62,426.3
+Sulawesi Tengah,Buol,339,3622.92
+Sulawesi Tengah,Donggala,858,8578.83
+Sulawesi Tengah,Kota Palu,87,410.75
+Sulawesi Tengah,Morowali,589,6056.81
+Sulawesi Tengah,Morowali Utara,625,6683.57
+Sulawesi Tengah,Parigi Moutong,1927,27413.09
+Sulawesi Tengah,Poso,1331,15653.91
+Sulawesi Tengah,Sigi,1536,13822.84
+Sulawesi Tengah,Tojo Una Una,118,1317.86
+Sulawesi Tengah,Toli Toli,652,9031.95
+Sulawesi Tenggara,Bombana,358,10043.82
+Sulawesi Tenggara,Buton,237,1369.0
+Sulawesi Tenggara,Buton Utara,202,992.27
+Sulawesi Tenggara,Kolaka,626,7738.3
+Sulawesi Tenggara,Kolaka Timur,765,11244.04
+Sulawesi Tenggara,Kolaka Utara,116,1125.61
+Sulawesi Tenggara,Konawe,2128,27250.83
+Sulawesi Tenggara,Konawe Kepulauan,14,252.47
+Sulawesi Tenggara,Konawe Selatan,1714,16782.31
+Sulawesi Tenggara,Konawe Utara,104,1673.19
+Sulawesi Tenggara,Kota Bau Bau,173,1365.59
+Sulawesi Tenggara,Kota Kendari,15,238.28
+Sulawesi Tenggara,Muna,47,822.96
+Sulawesi Tenggara,Muna Barat,196,1217.93
+Sulawesi Utara,Bolaang Mongondow,827,19659.83
+Sulawesi Utara,Bolaang Mongondow Selatan,139,1083.7
+Sulawesi Utara,Bolaang Mongondow Timur,98,1555.16
+Sulawesi Utara,Bolaang Mongondow Utara,556,3829.81
+Sulawesi Utara,Kepulauan Sangihe,7,18.04
+Sulawesi Utara,Kepulauan Talaud,44,249.09
+Sulawesi Utara,Kota Bitung,17,79.04
+Sulawesi Utara,Kota Kotamobagu,198,2135.76
+Sulawesi Utara,Kota Manado,12,54.02
+Sulawesi Utara,Kota Tomohon,88,957.04
+Sulawesi Utara,Minahasa,375,7171.58
+Sulawesi Utara,Minahasa Selatan,564,5346.95
+Sulawesi Utara,Minahasa Tenggara,304,2191.51
+Sulawesi Utara,Minahasa Utara,417,2711.84
+Sumatera Barat,Agam,3479,23654.85
+Sumatera Barat,Dharmasraya,784,4941.75
+Sumatera Barat,Kepulauan Mentawai,61,895.04
+Sumatera Barat,Kota Bukittinggi,54,383.51
+Sumatera Barat,Kota Padang,537,5841.63
+Sumatera Barat,Kota Padang Panjang,54,552.3
+Sumatera Barat,Kota Pariaman,319,2996.38
+Sumatera Barat,Kota Payakumbuh,245,2803.21
+Sumatera Barat,Kota Sawahlunto,477,1327.41
+Sumatera Barat,Kota Solok,188,1143.11
+Sumatera Barat,Lima Puluh Koto,1675,19426.49
+Sumatera Barat,Padang Pariaman,3215,18365.53
+Sumatera Barat,Pasaman,1651,17751.54
+Sumatera Barat,Pasaman Barat,1223,8872.93
+Sumatera Barat,Pesisir Selatan,1980,23885.1
+Sumatera Barat,Sijunjung,2194,10867.29
+Sumatera Barat,Solok,2699,20561.48
+Sumatera Barat,Solok Selatan,900,8102.86
+Sumatera Barat,Tanah Datar,1614,21909.38
+Sumatera Selatan,Banyuasin,3579,174370.86
+Sumatera Selatan,Empat Lawang,742,9339.68
+Sumatera Selatan,Kota Lubuk Linggau,134,1086.74
+Sumatera Selatan,Kota Pagar Alam,389,2946.52
+Sumatera Selatan,Kota Palembang,178,3409.15
+Sumatera Selatan,Kota Prabumulih,44,279.89
+Sumatera Selatan,Lahat,1440,12521.07
+Sumatera Selatan,Muara Enim,970,13905.82
+Sumatera Selatan,Musi Banyuasin,883,34646.42
+Sumatera Selatan,Musi Rawas,649,13327.88
+Sumatera Selatan,Musi Rawas Utara,243,2259.78
+Sumatera Selatan,Ogan Ilir,686,30934.54
+Sumatera Selatan,Ogan Komering Ilir,1724,97345.59
+Sumatera Selatan,Ogan Komering Ulu,539,3837.05
+Sumatera Selatan,Ogan Komering Ulu Selatan,1723,7178.02
+Sumatera Selatan,Ogan Komering Ulu Timur,2615,59522.13
+Sumatera Selatan,Penukal Abab Lematang Ilir,257,3691.22
+Sumatera Utara,Asahan,473,6538.01
+Sumatera Utara,Batubara,998,12075.26
+Sumatera Utara,Dairi,869,5694.16
+Sumatera Utara,Deli Serdang,2438,33861.22
+Sumatera Utara,Humbang Hasundutan,3201,11836.71
+Sumatera Utara,Karo,1013,14471.97
+Sumatera Utara,Kota Binjai,130,1208.36
+Sumatera Utara,Kota Gunungsitoli,67,1163.55
+Sumatera Utara,Kota Medan,175,1005.79
+Sumatera Utara,Kota Padang Sidempuan,421,3066.21
+Sumatera Utara,Kota Pematangsiantar,88,1519.73
+Sumatera Utara,Kota Tanjung Balai,37,72.75
+Sumatera Utara,Kota Tebing Tinggi,20,255.64
+Sumatera Utara,Labuhanbatu,576,16244.2
+Sumatera Utara,Labuhanbatu Selatan,34,174.52
+Sumatera Utara,Labuhanbatu Utara,497,11992.59
+Sumatera Utara,Langkat,1245,19432.12
+Sumatera Utara,Mandailing Natal,1760,11581.04
+Sumatera Utara,Nias,341,5985.33
+Sumatera Utara,Nias Barat,159,1803.78
+Sumatera Utara,Nias Selatan,1532,8619.85
+Sumatera Utara,Nias Utara,162,7172.87
+Sumatera Utara,Padang Lawas,668,5732.01
+Sumatera Utara,Padang Lawas Utara,1556,6853.99
+Sumatera Utara,Pakpak Bharat,642,1121.32
+Sumatera Utara,Samosir,2147,7289.18
+Sumatera Utara,Serdang Bedagai,1425,28024.87
+Sumatera Utara,Simalungun,1864,25342.69
+Sumatera Utara,Tapanuli Selatan,2284,12377.26
+Sumatera Utara,Tapanuli Tengah,1363,8533.25
+Sumatera Utara,Tapanuli Utara,4186,20534.53
+Sumatera Utara,Toba Samosir,2707,17083.59
